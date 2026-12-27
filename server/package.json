@@ -11,12 +11,12 @@
   },
   "dependencies": {
     "@poker/shared": "workspace:*",
-    "express": "^4.21.2",
-    "socket.io": "^4.8.1"
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
-    "@types/express": "^4.17.21",
-    "tsup": "^8.3.5",
-    "tsx": "^4.19.2"
+    "@types/express": "^4.17.25",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.16"
   }
 }
