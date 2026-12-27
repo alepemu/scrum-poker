@@ -137,3 +137,7 @@ first vote. `e2e/reveal-gate.spec.ts` asserts at the websocket frame rather than
 the playing card only gets its `aria-label` once the round is revealed, so a DOM-only check
 stays green while the value leaks. Helpers live in `e2e/fixtures.ts`; `seatAs` seeds the
 identity in localStorage, which is what makes a browser context a person.
+
+GitHub Actions (`.github/workflows/ci.yml`) runs lint, typecheck, both test suites, the build and a
+production dependency audit on every pull request and every push to `main`. Render deploys `main`
+independently, so a red run there does not stop a deployment.
